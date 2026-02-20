@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Habit Tracker</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <h1>Habit Tracker</h1>
+  <button id="contrastToggle">High Contrast</button>
+</header>
+
+<main class="dashboard">
+
+  <!-- HEATMAP SECTION -->
+  <section>
+    <h2>Calendar Heatmap</h2>
+    <canvas id="heatmapCanvas" width="700" height="150"></canvas>
+  </section>
+
+  <!-- HABIT LIST -->
+  <section>
+    <h2>Habits</h2>
+
+    <form id="habitForm">
+      <input type="text" id="habitName" placeholder="New habit..." required>
+      <button type="submit">Add</button>
+    </form>
+
+    <ul id="habitList"></ul>
+  </section>
+
+  <!-- INSIGHTS -->
+  <section>
+    <h2>Insights</h2>
+    <p>Current Streak: <span id="currentStreak">0</span></p>
+    <p>Longest Streak: <span id="longestStreak">0</span></p>
+    <p>Completion Rate: <span id="completionRate">0%</span></p>
+
+    <div class="summary">
+      <h3>Weekly Summary</h3>
+      <div class="progress-bar"><div id="weeklyBar"></div></div>
+
+      <h3>Monthly Summary</h3>
+      <div class="progress-bar"><div id="monthlyBar"></div></div>
+    </div>
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
